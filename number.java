@@ -29,6 +29,8 @@ public class number {
 
                 attempts++;
 
+                System.out.println("Attempt: " + attempts + " / 7");
+
                 if (guess > number) {
                     System.out.println("Too High!");
                 } else if (guess < number) {
@@ -38,8 +40,6 @@ public class number {
                     guessed = true;
                     break;
                 }
-
-                System.out.println("Attempts used: " + attempts);
             }
 
             if (guessed) {
